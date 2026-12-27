@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Thermal.bright",
+    "Thermal.thermal_patch",
+    "Thermal.packed_line",
+    "Thermal.contact_rule",
+    "Thermal.optical_bulk",
+    "Thermal.theorem_islands",
+    "Thermal.M_edges",
+    "Thermal.M_twist",
+    "Thermal.M_volume",
+    "Thermal.M_thermal",
+    "Thermal.M_cooling",
+    "Thermal.M_polarization",
+    "Thermal.M_fragment",
+    "Thermal.M_amplitude",
+    "Thermal.M_counterexample"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

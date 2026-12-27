@@ -1,0 +1,376 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Thermal Collapse of Continuous Zero-Temperature Optical Conductivity in Two Dimensions",
+    "description": "We formally establish two complementary results on the optical conductivity of two-dimensional quantum lattice systems in the full grand-canonical Gibbs trace, working directly with finite-dimensional matrix operators and finite Borel spectral half-measures without external statistical-mechanics axioms. First (static-island no-go theorem, Thermal.theorem_islands), for any planar family of finite-range local Hamiltonians with finite-valued conserved static labels in which every finite open rectangle and internal label pattern can be isolated across the entire Peierls probe family by fixing a finite translated square label pattern (under a field-independent unitary identification absorbing any constant energy shift into the exterior), the area-normalized open-square optical half-measures admit weak accumulation points at every fixed inverse temperature β > 0. Every weak bulk accumulation point retains every bright positive finite-box transition energy as a strictly positive point mass, and its positive-frequency topological support equals the closure of those finite-box lines intersected with (0, ∞). Consequently, either an open gap opens immediately above zero frequency (forcing vanishing real-axis boundary values inside the gap) or positive-mass poles accumulate at zero frequency (forcing divergence of the Lorentzian absorption to +∞ arbitrarily close to zero); in either case, a finite strictly positive pointwise real-axis DC conductivity is impossible. Second (microscopic periodic dimer counterexample, Thermal.M_counterexample), we construct a single fixed two-dimensional finite-range periodic Hamiltonian on L × L tori (L = n + 3 ≥ 3) with nearest-neighbor interactions in the edge sector (charged edge dimers and three neutral spins per edge) and an independent diagonal vertex sector, at spin coupling J = 1 and chemical potential 1/2 < μ < 2/3, with no extra hopping. Every static phase twist is removable by a diagonal unitary conjugation, so the static free energy is phase-independent and the static stiffness vanishes identically (Υ = 0). Because bad edges leave frozen boundary fields on adjacent good segments, we prove periodic row cutting directly without invoking the open-box theorem. At every fixed β > 0, weak bulk accumulation points exist, and all positive temperatures and all bulk accumulation points share the same countable set C_μ ⊂ (0, ∞) of strictly positive atoms, with vanishing Drude weight (D = 0), finite inverse-square moment ∫ E⁻² dν(E) < ∞, quadratic infrared depletion ν((0, Ω]) = o_β(Ω²), boundary value +∞ on C_μ, and Lebesgue-almost-everywhere zero boundary value. In contrast, as β → ∞ and L → ∞ jointly (with arbitrary relative rates), the finite-volume optical measures converge weakly to a unique μ-independent cold measure ν_cold, to which every selection β ↦ ν_β of fixed-temperature bulk accumulation points also converges as β → ∞. Matching all even moments to four critical Majorana chains in a product vacuum and evaluating the finite overlap determinant via Cauchy determinants, Wallis products, canonical Barnes products, and a weak limit of weighted four-color strict partitions, we prove that ν_cold restricted to (-∞, 1) has vanishing Drude weight and a strictly positive continuous density g on (0, 1) with right limit g(0+) = σ_0 = (π/2) [G(1/2) G(3/2)]⁴ > 0. At zero temperature, both the band-averaged DC limit and the pointwise real-axis DC limit equal σ_0 > 0, and weak convergence forces C_μ to be dense in (0, 1). Hence at every fixed β > 0 the pointwise real-axis DC limit fails to exist for every bulk accumulation point (refuting both PointIII and FullIII for all real values), while shrinking the frequency band before cooling yields 0 and cooling before shrinking the band yields σ_0 > 0. All fifteen comparison targets in the Thermal namespace are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and were verified locally on x86_64 Linux by both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Thermal Collapse of Continuous Zero-Temperature Optical Conductivity in Two Dimensions",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof of (1) the open-box static-island no-go theorem for finite-temperature optical conductivity of planar lattice systems with conserved finite-valued local labels, and (2) the microscopic periodic two-dimensional dimer counterexample separating zero-temperature band-averaged and pointwise optical DC limits from fixed-temperature pointwise and band-first limits. Key proof ingredients include scalar-convexity full-Gibbs patch insertion bounds, single-copy Peierls splitting and tiling multiplicity, contact and second-moment tightness, exact periodic fragment cutting with frozen boundary fields, inverse-square fragment domination and dyadic Lebesgue-a.e. boundary vanishing, defect-density and fermionic excitation bounds with factorial nested-commutator moment determination (without assuming unique thermal limits or Wick's theorem at positive temperature), an exterior-algebra determinant evaluation without invertibility assumptions, Wallis and canonical Barnes product normalization, a one-sided monotone moment convergence proof for four-color weighted strict partitions, and compact energy-scale inversion for the low-frequency density. See docs/Proof.md for the complete mathematical guide."
+    },
+    {
+      "title": "Statistical-Mechanical Theory of Irreversible Processes. I. General Theory and Simple Applications to Magnetic and Conduction Problems",
+      "authors": [
+        {
+          "name": "Ryogo Kubo"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1143/JPSJ.12.570",
+      "location": "Journal of the Physical Society of Japan 12, 570–586 (1957)",
+      "note": "Foundational linear-response theory of electrical and optical conductivity. All finite-volume Lehmann representations, contact sum rules, and limiting measures here are proved directly in Lean."
+    },
+    {
+      "title": "Theory of the Insulating State",
+      "authors": [
+        {
+          "name": "Walter Kohn"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRev.133.A171",
+      "location": "Physical Review 133, A171–A181 (1964)",
+      "note": "Foundational analysis of Drude weight and electromagnetic phase twists in lattice systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Insulator, metal, or superconductor: The criteria",
+      "authors": [
+        {
+          "name": "Douglas J. Scalapino"
+        },
+        {
+          "name": "Steven R. White"
+        },
+        {
+          "name": "Shoucheng Zhang"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.47.7995",
+      "location": "Physical Review B 47, 7995–8007 (1993)",
+      "note": "Background reference distinguishing static superfluid stiffness, Drude weight, and low-frequency optical absorption via order of limits. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Drude weight in systems with open boundary conditions",
+      "authors": [
+        {
+          "name": "Marcos Rigol"
+        },
+        {
+          "name": "B. Sriram Shastry"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.77.161101",
+      "location": "Physical Review B 77, 161101(R) (2008)",
+      "note": "Background discussion of optical sum rules and boundary conditions in finite quantum lattice systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "The Theory of the G-function",
+      "authors": [
+        {
+          "name": "E. W. Barnes"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "location": "Quarterly Journal of Pure and Applied Mathematics 31, 264–314 (1900)",
+      "note": "Classical definition of the Barnes G-function. All required convergence and product-limit identities at arguments 1/2 and 3/2 are proved directly in Lean."
+    },
+    {
+      "title": "Contributions to the Theory of the Barnes Function",
+      "authors": [
+        {
+          "name": "Victor S. Adamchik"
+        }
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/math/0308086",
+      "location": "arXiv:math/0308086, p. 2; also NIST Digital Library of Mathematical Functions (DLMF), Eq. 5.17.3 (https://dlmf.nist.gov/5.17#E3)",
+      "note": "Full text consulted for the canonical Weierstrass product normalization of G(1 + z) used in Thermal.barnesAtOnePlus. Series convergence at z = ±1/2 and the Cauchy-product limit are proved from first principles in Thermal/Barnes.lean without assuming any external special-function theorem."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/bm-cylinder-z-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization from which this repository adapts the standalone verification harness structure (scripts/audit.py, scripts/compare.sh, scripts/environment.sh, scripts/measure.py, scripts/bwrap-threads.sh, and offline scripts/check.py). All mathematical definitions and Lean proofs in Thermal/ are completely independent; there is no Lake dependency."
+    },
+    {
+      "id": "https://github.com/takkyu2/holsm-counting-lean",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 formalization (Zenodo Concept DOI https://doi.org/10.5281/zenodo.25667914) whose single-pass verification runner pattern informed scripts/verify.sh. Zero Lean code or compiled dependencies are shared."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B20"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0 on an x86_64 Linux verification host.",
+        "prompting_notes": "The author specified the static-island no-go theorem, the periodic dimer counterexample, the limit-order targets, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel verification via Lean and con-ron). OpenAI Codex developed the formal proofs, exact finite basis checks, and verification scripts; standalone documentation and release metadata were subsequently audited."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All fifteen comparison targets listed in comparator.json (in Solution.lean) and their complete 151-module proof dependency closure (Solution.lean and 150 modules under Thermal/) are proved with zero sorry placeholders and no import of Challenge.lean. Challenge.lean imports only Mathlib, shares its public definition preamble verbatim with Thermal/Statement.lean, and declares fifteen private statement-only axioms spec_* passed directly to fifteen public theorems of matching types; these private declarations are absent from Solution.lean and excluded from permitted_axioms.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "Thermal.bright",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.thermal_patch",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.packed_line",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.contact_rule",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.optical_bulk",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.theorem_islands",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_edges",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_twist",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_volume",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_thermal",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_cooling",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_polarization",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_fragment",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_amplitude",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "Thermal.M_counterexample",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Units fix lattice spacing, elementary charge, hbar, and k_B to 1, and temperature is parameterized by inverse temperature β > 0. Optical spectra are represented as finite Borel half-measures Spectrum := FiniteMeasure ℝ storing the positive-frequency weight plus half of any zero-frequency atom (so Drude ν = (2/π) mass ν {0}, with no mass on (-∞, 0)); absorb integrates P_η(ω - x) + P_η(ω + x), recovering the symmetric two-sided real-part conductivity by reflection. In the open-box theorems (bright through theorem_islands), Rect := ℕ × ℕ stores side lengths minus one (Cells d := Fin (d.1 + 1) × Fin (d.2 + 1)), ensuring every rectangle is nonempty; bounded-degree locality and translated single-copy isolation are encoded directly through bounded-degree charge-transfer words in energy coordinates (Words, LocalBox, bounding the degree of the graph of potentially noncommuting terms and label-site incidence) and translated single-copy Peierls-family factorization (Splits, Islands), absorbing any field-independent energy shift into the exterior probe R.K; arbitrary open rectangles supply the active line set active M β, while increasing open squares (L, L) supply the bulk measures boxes M β L. IslandResult asserts (μ : Measure ℝ).support ∩ Ioi 0 = closure (active M β) ∩ Ioi 0 (and leaves open the limiting mass at 0, whether D = 0, and whether a continuous component coexists on the closure of active lines); periodic boundaries, dynamical labels, and percolation examples lie outside theorem_islands. For the periodic dimer model M (M_edges through M_counterexample), opticalM μ β n uses square tori of side L = n + 3 ≥ 3 with spin coupling J = 1, zero extra hopping, and InWindow μ := 1/2 < μ ∧ μ < 2/3, summing over the complete unprojected grand-canonical Gibbs trace of all diagonal vertex states, all 32 physical edge states (all three charge sectors k ∈ {0, 1, 2} and all neutral spins), and both coordinate axes (measuring the first axis, with perpendicular rows and diagonal vertices contributing zero polarization). Several definitions use Lean totalization conventions whose physical domains are justified explicitly by theorems: (1) coeff β f a b evaluates (b - a)⁻¹ only when a < b (0 otherwise), and response / LocalBox.avg divide by strictly positive partition functions and areas on nonempty finite index types; (2) modes H returns (0, 1) if H is not Hermitian, while M_twist proves (ringH μ a).IsHermitian and every internal application proves Hermiticity so the fallback branch is never used; (3) stiffness and twistSlope use Lean's totalized deriv, while M_twist proves global constancy staticFree μ β θ = staticFree μ β 0 for all θ : Fields L and explicit HasDerivAt for twistSlope at 0 (with first-order HasDerivAt of twist proved at all real t in Thermal/Phase.lean); (4) M_twist requires [NeZero L] whereas M_fragment quantifies over all L : ℕ (holding trivially at L = 0 where ringP is zero); (5) flatLog L sums Real.log (i - j) - Real.log (i - (j + 1/2)), using Mathlib's Real.log 0 = 0 to omit the diagonal i = j and Real.log (-x) = Real.log x so the first double sum equals log ∏_{i < j} (j - i)²; (6) barnesAtOnePlus z uses Mathlib's totalized tsum, while M_amplitude proves Summable (barnesTerm z) at |z| = 1/2; (7) LowDensity ν g requires g : ℝ → ℝ to be globally continuous and strictly positive (obtained in Thermal/Jacobian.lean by clipping the energy argument of the inverse scale map to [0, 1]), while the measure equality (ν : Measure ℝ).restrict (Iio 1) = (volume.restrict (Ioo 0 1)).withDensity (fun x => ENNReal.ofReal (g x)) governs only (-∞, 1), implying ν((-∞, 0]) = 0 and Drude ν = 0 without constraining absorption at energies ≥ 1; (8) in Hot C ν, the Lebesgue-null exception set of ∀ᵐ x, Boundary ν x 0 may depend on β and on the bulk accumulation point ν, whereas the countable atom set C = lights μ ⊂ (0, ∞) depends only on μ and is proved dense in (0, 1) across all fixed-temperature bulk limits; (9) BandDC, BandFirst, and CoolingFirst test the positive half-open interval (0, Ω] (excluding zero; Drude ν = 0 is stated separately); (10) M_counterexample places ∃ A ν g outside ∀ μ, InWindow μ (establishing μ-independence of ν_cold, g, and σ_0) and makes no assumption that the fixed-temperature volume limit of opticalM μ β is unique as L → ∞; (11) scripts/finite.py provides independent exact combinatorial checks of the 32-state edge basis and boundary-field bond energies outside comparator.json. No claim is made about uniqueness of fixed-temperature thermodynamic limits, density of bright lines for a single fixed boundary-spin pair, extra hopping perturbations, parameters outside 1/2 < μ < 2/3, or generic metallic transport phases."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified on a Linux x86_64 host via scripts/verify.sh (a single clean build of Challenge plus Solution and its 150 imported Thermal/ modules, with source, dependency, exact finite-basis, and 158-declaration axiom audits, followed by Lake Comparator inside bubblewrap with both Lean's default kernel and con-ron --jobs=2 --verified), an independent isolated replay of the six open-box targets via scripts/verify-islands.sh, and PalomarSubmission static validation. Standalone packaging edited only docstring comments in Challenge.lean, Solution.lean, and Thermal/Statement.lean to remove internal draft equation numbers, leaving 100% of non-comment Lean code byte-for-byte identical to the VM-verified build, and replaced internal working notes with the standalone English documentation and v0.4 metadata. These checks constitute a local self-assessment rather than independent peer review. See docs/Verification.md for full records."
+  },
+  "alignment": {
+    "targets": [
+      "Thermal.bright",
+      "Thermal.thermal_patch",
+      "Thermal.packed_line",
+      "Thermal.contact_rule",
+      "Thermal.optical_bulk",
+      "Thermal.theorem_islands",
+      "Thermal.M_edges",
+      "Thermal.M_twist",
+      "Thermal.M_volume",
+      "Thermal.M_thermal",
+      "Thermal.M_cooling",
+      "Thermal.M_polarization",
+      "Thermal.M_fragment",
+      "Thermal.M_amplitude",
+      "Thermal.M_counterexample"
+    ]
+  }
+}

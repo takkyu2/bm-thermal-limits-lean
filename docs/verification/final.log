@@ -1,0 +1,343 @@
+Archive source 27ecd80c691db7f4e9525c39dede7bd0c5b85b44 package tree 9c9d5ea78e557ebd795ad39d0ae8bfc90690161e
+Preparing /home/kou/work/lean/bm-thermal-limits-lean/.lake/final.bykvRWnL at 2026-12-27T12:56:10Z
+Archive agrees byte for byte with synchronized root
+188 /home/kou/work/lean/bm-thermal-limits-lean/.lake/final1.sha256
+2e394ab864b84fc5f855076cc6a39ca0119a8587e04d590db657473a3779cc9d  /home/kou/work/lean/bm-thermal-limits-lean/.lake/final1.sha256
+Dependency copy and setup took 5 seconds
+timeout --kill-after=30s 3600s env VERIFY_JOBS=2 bash scripts/verify.sh
+Local verification 2026-12-27T12:56:15Z workspace=/home/kou/work/lean/bm-thermal-limits-lean/.lake/final.bykvRWnL/.lake/verify.wLSuTCae
+JOBS=2 LEAN_NUM_THREADS=1 LEAN_IMPORT_WORKERS=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONHASHSEED=0
+bubblewrap 0.12.0
+edbc45ca6d36a62a20856a62a2120ca62d736b00bf05327262d5c23acd18bf0a  /opt/palomar/bin/bwrap
+Fresh project build, dependency cache restored
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=188 bytes=946681 limit=524288000
+proof, configuration and script inputs=168 sha256=fe46d9e7a81d35cf8da9c579c5d36000abcc99efe8a695bc7c8a316a3d5d9c4f
+Palomar source rules (local) {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 153}, maximum=678
+Challenge lines=678 bytes=30824
+Solution import closure=151 project modules, independent of Challenge
+matched statement texts=15 private specification slots=15
+proof source declarations with forbidden primitives or extra axioms=0
+formalization.yaml passes Palomar's mechanical metadata contract
+sources status=0 seconds=0.26 largest_child_maxrss_KiB=104900 sampled_tree_rss_KiB=448 sampled_simultaneous_lean=0 samples=1
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+dependencies status=0 seconds=0.26 largest_child_maxrss_KiB=88368 sampled_tree_rss_KiB=188 sampled_simultaneous_lean=0 samples=1
+M1 physical states 32 good 16 frozen 16
+M1 direction, inverse and logical flip checks 64
+M2 bad-good bond energies -3 -1 1 3
+finite status=0 seconds=0.02 largest_child_maxrss_KiB=13180 sampled_tree_rss_KiB=236 sampled_simultaneous_lean=0 samples=1
+✔ [18547/18555] Built Thermal.WeakBand (2.2s)
+✔ [18549/18555] Built Thermal.Orders (2.2s)
+✔ [18551/18555] Built Thermal.Counterexample (2.0s)
+✔ [18553/18555] Built Solution (2.2s)
+Build completed successfully (18555 jobs).
+build status=0 seconds=376.87 largest_child_maxrss_KiB=2909024 sampled_tree_rss_KiB=3927280 sampled_simultaneous_lean=1 samples=377
+Python 3.12.3
+Linux x86_64
+4fe0e8108615017461a0fbb36263106622f8f1c93155af65945152329af16227  Challenge.lean
+d1b32359f1c63189dd7073ff999df8d1f8c904bb31ac9cb51633b8c8d486d837  Solution.lean
+0da92d761d65f126c9e68eb97ab227dd3ef2ff023a7c7d08fd4688c627ced5ec  comparator.json
+942039042f46843207ff499a402944f121f955f747aeb4041746158c70d3e883  /home/kou/work/lean/bm-thermal-limits-lean/.lake/final.bykvRWnL/.lake/verify.wLSuTCae/build.log
+axioms status=0 seconds=2.32 largest_child_maxrss_KiB=3723392 sampled_tree_rss_KiB=4541764 sampled_simultaneous_lean=1 samples=3
+Thermal.bright (β a b : ℝ) (j : ℂ) (hβ : 0 < β) (h : a < b) : 0 < Thermal.strength β a b j ↔ j ≠ 0
+Thermal.thermal_patch {ι S A T : Type} [Fintype ι] [DecidableEq ι] [Nonempty ι] {r : ℕ} [Fintype S] [Fintype A]
+  [DecidableEq S] [Fintype T] [DecidableEq T] [DecidableEq A] (M : Thermal.LocalBox A S ι r) (β : ℝ) (hβ : 0 < β)
+  (e : T ↪ S) (w : T → A) (g : (S → A) → ℝ) (hg : ∀ (τ : S → A), 0 ≤ g τ)
+  (ho : ∀ (τ : S → A), g (Function.extend (⇑e) w τ) = g τ) :
+  ∑ τ, M.part β τ * g τ ≤ Thermal.cost A T r β * ∑ τ, M.part β τ * g τ * if τ ∘ ⇑e = w then 1 else 0
+Thermal.packed_line {ι κ S T A I V : Type} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ] [Nonempty ι]
+  [Nonempty κ] [Fintype T] [Fintype V] [Fintype S] [Nonempty S] [DecidableEq S] [Fintype A] [Nonempty A] [DecidableEq A]
+  [DecidableEq V] {r : ℕ} [Fintype I] (M : Thermal.LocalBox A S ι r) (B : Thermal.Probe T κ) (e : I → T ↪ S)
+  (p : I → V ↪ S) (w : V → A) (hd : ∀ (i j : I), i ≠ j → ∀ (t u : T), (e i) t ≠ (e j) u)
+  (hs : ∀ (τ : S → A) (i : I), τ ∘ ⇑(p i) = w → Thermal.Splits (M.block τ) B (e i)) (β : ℝ) (hβ : 0 < β) (x : ℝ) :
+  ↑(Fintype.card I) * B.opt β 1 (Thermal.point x) / (↑(Fintype.card S) * Thermal.cost A V r β) ≤
+    M.avg β (Thermal.point x)
+Thermal.contact_rule {ι S : Type} [Fintype ι] [DecidableEq ι] {m : ℕ} {P : Thermal.Probe S ι}
+  (W : Thermal.Words S ι m P) (β : ℝ) :
+  P.J 1 = Complex.I • Thermal.comm (Thermal.energy P.E) W.X ∧
+    Thermal.raw β P.E (P.J 1) 1 =
+      Real.pi / 2 * ∑ j, Real.exp (-β * P.E j) * (Thermal.comm W.X (Thermal.comm (Thermal.energy P.E) W.X) j j).re
+Thermal.optical_bulk {A Q : Type} [Fintype Q] [DecidableEq Q] [Nonempty Q] [Fintype A] [Nonempty A] {r : ℕ}
+  (M : Thermal.Plane A Q r) (β : ℝ) (hβ : 0 < β) : ∃ ν, Thermal.Bulk (Thermal.boxes M β) ν
+Thermal.theorem_islands {A Q : Type} [Fintype Q] [DecidableEq Q] [Nonempty Q] [Fintype A] [Nonempty A] {r : ℕ}
+  (M : Thermal.Plane A Q r) (h : Thermal.Islands M) (β : ℝ) (hβ : 0 < β) :
+  (∃ ν, Thermal.Bulk (Thermal.boxes M β) ν) ∧
+    ∀ (μ : Thermal.Spectrum), Thermal.Bulk (Thermal.boxes M β) μ → Thermal.IslandResult M β μ
+Thermal.M_edges :
+  (Function.Bijective fun z => Thermal.physical z.1 z.2) ∧
+    (∀ (a : Bool) (s : Thermal.Spin),
+        Thermal.charge a s = Thermal.occ (Thermal.physical a s).1 + Thermal.rightN a s ∧
+          Thermal.orderX a s 0 =
+            (Thermal.rightN a s - Thermal.occ (Thermal.physical a s).1) * Thermal.sg (s 1) * Thermal.sg (s 2) *
+              Thermal.sg (s 3)) ∧
+      ∀ (s : Thermal.Spin) (c : Thermal.Color),
+        Thermal.physical false (Thermal.changeSpin s c) =
+            ((Thermal.physical false s).2.1, (Thermal.physical false s).1, if c = 1 then !s 1 else s 1,
+              if c = 2 then !s 2 else s 2, if c = 3 then !s 3 else s 3) ∧
+          Thermal.rightN false s = (1 + ∏ d, Thermal.sg (s d)) / 2
+Thermal.M_twist (μ β : ℝ) {L : ℕ} [NeZero L] (θ : Thermal.Fields L) :
+  Thermal.staticFree μ β θ = Thermal.staticFree μ β 0 ∧
+    Thermal.stiffness μ β θ = 0 ∧
+      ∀ (a : Thermal.Cuts L),
+        Matrix.IsHermitian (Thermal.ringH μ a) ∧
+          (∀ (ξ : Fin L → ℝ),
+              Thermal.Z β (Thermal.modes (Thermal.twist μ a ξ)).1 = Thermal.Z β (Thermal.modes (Thermal.ringH μ a)).1) ∧
+            ∀ (x y : Thermal.Row L),
+              Thermal.twistSlope μ a x y 0 = -(Complex.I • Thermal.comm (Thermal.ringH μ a) (Thermal.ringP a)) x y ∧
+                HasDerivAt (Thermal.twistSlope μ a x y)
+                  (Thermal.comm (Thermal.ringP a) (Thermal.comm (Thermal.ringH μ a) (Thermal.ringP a)) x y) 0
+Thermal.M_volume (μ : ℝ) {β : ℝ} (hb : 0 < β) (n : ℕ) (s : Set ℝ) :
+  Thermal.mass (Thermal.opticalM μ β n) s = (Thermal.rowM μ (n + 3)).opt β (s.indicator 1) / ↑(n + 3)
+Thermal.M_thermal {μ : ℝ} (hμ : Thermal.InWindow μ) :
+  (∃ u, Thermal.ThermalSelection μ u) ∧
+    ∃ C,
+      C.Countable ∧
+        C ⊆ Set.Ioi 0 ∧
+          ∀ (β : ℝ), 0 < β → ∀ (ν : Thermal.Spectrum), Thermal.Bulk (Thermal.opticalM μ β) ν → Thermal.Hot C ν
+Thermal.M_cooling {μ : ℝ} (hμ : Thermal.InWindow μ) :
+  ∃ ν,
+    Filter.Tendsto (fun p => Thermal.opticalM μ p.1 p.2) Filter.atTop (nhds ν) ∧
+      ∀ (u : ℝ → Thermal.Spectrum), Thermal.ThermalSelection μ u → Filter.Tendsto u Filter.atTop (nhds ν)
+Thermal.M_polarization (μ : ℝ) {β : ℝ} (hb : 0 < β) (n : ℕ) (s : Set ℝ) :
+  Thermal.mass (Thermal.opticalM μ β n) s = Thermal.polarizationSum β (Thermal.torusM μ (n + 3)) s / ↑(n + 3) ^ 2
+Thermal.M_fragment {L : ℕ} (a : Thermal.Cuts L) (V : Thermal.Row L → ℝ) {β : ℝ} (hb : 0 < β) :
+  have H := Thermal.energy V - Thermal.quantum a;
+  have ν := (Thermal.table H (Thermal.ringP a)).light β;
+  Thermal.comm (Thermal.ringP a) (Thermal.comm H (Thermal.ringP a)) = Thermal.quantum a ∧
+    ∫ (x : ℝ), (x ^ 2)⁻¹ ∂↑ν ≤ Real.pi * β * ↑L ^ 2 ∧ Thermal.mass ν Set.univ ≤ 2 * Real.pi * ↑L
+Thermal.M_amplitude :
+  (∀ (z : ℝ), |z| = 1 / 2 → Summable (Thermal.barnesTerm z)) ∧
+    Filter.Tendsto Thermal.flatAmplitude Filter.atTop
+      (nhds (Thermal.barnesAtOnePlus (-1 / 2) * Thermal.barnesAtOnePlus (1 / 2)))
+Thermal.M_counterexample :
+  ∃ A ν g,
+    have σ := Real.pi / 2 * A ^ 4;
+    A = Thermal.barnesAtOnePlus (-1 / 2) * Thermal.barnesAtOnePlus (1 / 2) ∧
+      0 < A ∧
+        Filter.Tendsto Thermal.flatAmplitude Filter.atTop (nhds A) ∧
+          0 < σ ∧
+            Thermal.LowDensity ν g ∧
+              g 0 = σ ∧
+                Thermal.Drude ν = 0 ∧
+                  (∀ x ∈ Set.Ioo 0 1, Thermal.Boundary ν x (g x)) ∧
+                    Thermal.BandDC ν σ ∧
+                      Thermal.PointDC ν σ ∧
+                        ∀ (μ : ℝ),
+                          Thermal.InWindow μ →
+                            Filter.Tendsto (fun p => Thermal.opticalM μ p.1 p.2) Filter.atTop (nhds ν) ∧
+                              (∃ u, Thermal.ThermalSelection μ u) ∧
+                                (∃ C,
+                                    C.Countable ∧
+                                      C ⊆ Set.Ioi 0 ∧
+                                        Thermal.DenseLines C 1 ∧
+                                          ∀ (β : ℝ),
+                                            0 < β →
+                                              ∀ (ρ : Thermal.Spectrum),
+                                                Thermal.Bulk (Thermal.opticalM μ β) ρ →
+                                                  Thermal.Hot C ρ ∧ ∀ (v : ℝ), ¬Thermal.PointDC ρ v) ∧
+                                  (∀ (v : ℝ), ¬Thermal.PointIII μ v ∧ ¬Thermal.FullIII μ v) ∧
+                                    ∀ (u : ℝ → Thermal.Spectrum),
+                                      Thermal.ThermalSelection μ u →
+                                        Filter.Tendsto u Filter.atTop (nhds ν) ∧
+                                          (∀ Ω ∈ Set.Ioo 0 1,
+                                              Filter.Tendsto (fun β => Thermal.band (u β) Ω) Filter.atTop
+                                                (nhds (Thermal.band ν Ω))) ∧
+                                            (∀ (v : ℝ), Thermal.BandFirst u v ↔ v = 0) ∧
+                                              ∀ (v : ℝ), Thermal.CoolingFirst u v ↔ v = σ
+'Thermal.bright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.packed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.contact_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.optical_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.theorem_islands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_cooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_polarization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_fragment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.M_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Change.raw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.tensor_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Words.velocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Words.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.gibbs_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Splits.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.raw_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LocalBox.moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LocalBox.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Bulk.lower_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Bulk.zero_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.tight_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.weak_absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.atom_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.inside_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Accumulating.no_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Frame.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.table_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.table_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.table_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.phase_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.twist_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.physical_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.exch_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.held_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.optical_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.held_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.patch_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.no_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Run.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.has_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Run.held_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Run.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.split_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Table.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Table.inv_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.fragment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.stage_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.cap_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.volume_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.exists_hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.dominated_hot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.fragment_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.inverse_little' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_drude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.singular_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.row_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.defect_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.near_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.χCAR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.ann_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.rAnn_car' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.quad_NS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.quad_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.quad_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.spin_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.CAR.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.CAR.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Line.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.ringH_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.ground_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Wire.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.contraction_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Scene.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Scene.local_cold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.local_bound_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.vanish_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.reference_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.raw_nest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_mom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.cap_lim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.Capped.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.slab_cools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.selection_cools' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.spectral_cooling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.vac_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.selection_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.rate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.overlap_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.prob_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.cauchy_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.overlap_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.prob_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.log_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.row_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.half_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.flat_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.barnes_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.barnes_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.grid_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.base_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.residue_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.down_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.branch_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.flow_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.total_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.mono_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.shifted_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.mono_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.law_determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.partition_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.pair_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.paired_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.block_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.joined_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.full_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.energy_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.soft_hasDeriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.pair_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.psi_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.gap_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.block_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.stairs_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.stairs_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.profile_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.inverse_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.profile_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.density_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.open_test_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.vacuum_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LowDensity.no_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.cauchy_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.tails_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LowDensity.real_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LowDensity.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.weak_Ioc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LowDensity.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.hot_no_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.no_III' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.band_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.LowDensity.cool_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.row_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.segment_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.full_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+#check verified types=15
+#print axioms checked=158 standard whitelist only, sha256=fe559a4114384eb422b033f916c026d63212f81b72f757ec675f77e0b1b5ac99
+VM-only external kernel configuration {'con-ron': ['/opt/palomar/bin/con-ron', '--jobs=2', '--verified']}
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Thermal.bright, Thermal.thermal_patch, Thermal.packed_line, Thermal.contact_rule, Thermal.optical_bulk, Thermal.theorem_islands, Thermal.M_edges, Thermal.M_twist, Thermal.M_volume, Thermal.M_thermal, Thermal.M_cooling, Thermal.M_polarization, Thermal.M_fragment, Thermal.M_amplitude, Thermal.M_counterexample, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18552 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Thermal.bright, Thermal.thermal_patch, Thermal.packed_line, Thermal.contact_rule, Thermal.optical_bulk, Thermal.theorem_islands, Thermal.M_edges, Thermal.M_twist, Thermal.M_volume, Thermal.M_thermal, Thermal.M_cooling, Thermal.M_polarization, Thermal.M_fragment, Thermal.M_amplitude, Thermal.M_counterexample, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 71151 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator status=0 seconds=215.67 largest_child_maxrss_KiB=1150252 sampled_tree_rss_KiB=7315232 sampled_simultaneous_lean=0 samples=216
+con-ron first_to_last_s=16.01 sampled_rss_KiB=496268 samples=17
+leanchecker first_to_last_s=134.09 sampled_rss_KiB=1231356 samples=135
+leanexport first_to_last_s=36.03 sampled_rss_KiB=7200672 samples=31
+Local verification passed 2026-12-27T13:06:11Z total_seconds=596
+All source hashes unchanged, including documentation and previous records
+End-to-end with dependency copy 2026-12-27T13:06:11Z wall_seconds=601

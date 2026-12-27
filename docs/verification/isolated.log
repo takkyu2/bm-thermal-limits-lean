@@ -1,0 +1,99 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+Palomar tool fingerprints
+verify_submission 5671baebca65422b9d2d7f76f623aa7c7475f236ffd2d68d1eecef04a333cc9e
+submission_contract 264b7da57bd099b7cd4da15b580b32978671a60b8b396c60920f584176224cc3
+source_requirements 971950a45500ad8ba8c9061eb51716bc1c38f411ff877c447b6de527b23d2c6d
+con-ron v4.37.0-rc2 sha256=ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de
+Apache-2.0 sha256=cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+checkout files=184 bytes=874680 limit=524288000
+proof, configuration and script inputs=168 sha256=fe46d9e7a81d35cf8da9c579c5d36000abcc99efe8a695bc7c8a316a3d5d9c4f
+Palomar source rules (local) {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 153}, maximum=678
+Challenge lines=678 bytes=30824
+Solution import closure=151 project modules, independent of Challenge
+matched statement texts=15 private specification slots=15
+proof source declarations with forbidden primitives or extra axioms=0
+formalization.yaml passes Palomar's mechanical metadata contract
+dependency Cli 50810f72af7618bee62fe9800dc26e806c188703
+dependency LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+dependency Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+dependency aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+dependency batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+dependency importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+dependency mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+dependency plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+dependency proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+Challenge source dependencies 2 {'source_count': 2, 'dependencies': [{'repository': 'leanprover-community/mathlib4', 'provenance': 'allowlisted'}], 'untrusted_sources': [], 'trust_level': 'high'}
+standalone inputs=29 sha256=117c903d1f3b80a95683d62aa6f5073a109c2302f87e592741d5d0109e5eb561
+Island input /home/kou/work/lean/bm-thermal-limits-lean/.lake/islands.yelxcj3w
+✔ [18249/18263] Built Thermal.Statement (3.3s)
+✔ [18251/18263] Built Thermal.Words (2.4s)
+✔ [18253/18273] Built Thermal.Spectral (2.4s)
+✔ [18255/18273] Built Thermal.Gibbs (2.4s)
+✔ [18257/18273] Built Thermal.Grid (2.2s)
+✔ [18259/18273] Built Thermal.Patch (2.5s)
+✔ [18261/18286] Built Thermal.Moment (2.5s)
+✔ [18263/18286] Built Thermal.Insert (2.1s)
+✔ [18264/18286] Built Thermal.Bounds (2.5s)
+✔ [18268/18289] Built Thermal.Product (2.3s)
+✔ [18270/18289] Built Challenge (2.9s)
+✔ [18271/18289] Built Thermal.SumRule (2.1s)
+✔ [18273/18289] Built Thermal.Split (2.6s)
+✔ [18277/18289] Built Thermal.Mass (2.4s)
+✔ [18279/18289] Built Thermal.Copies (2.2s)
+✔ [18281/18289] Built Thermal.Tight (2.1s)
+✔ [18282/18289] Built Thermal.Poisson (2.6s)
+✔ [18285/18289] Built Thermal.Islands (2.4s)
+✔ [18287/18289] Built Solution (2.0s)
+Build completed successfully (18289 jobs).
+build status=0 seconds=53.85 largest_child_maxrss_KiB=2881028 sampled_tree_rss_KiB=3903456 sampled_simultaneous_lean=1 samples=54
+Thermal.bright (β a b : ℝ) (j : ℂ) (hβ : 0 < β) (h : a < b) : 0 < Thermal.strength β a b j ↔ j ≠ 0
+Thermal.thermal_patch {ι S A T : Type} [Fintype ι] [DecidableEq ι] [Nonempty ι] {r : ℕ} [Fintype S] [Fintype A]
+  [DecidableEq S] [Fintype T] [DecidableEq T] [DecidableEq A] (M : Thermal.LocalBox A S ι r) (β : ℝ) (hβ : 0 < β)
+  (e : T ↪ S) (w : T → A) (g : (S → A) → ℝ) (hg : ∀ (τ : S → A), 0 ≤ g τ)
+  (ho : ∀ (τ : S → A), g (Function.extend (⇑e) w τ) = g τ) :
+  ∑ τ, M.part β τ * g τ ≤ Thermal.cost A T r β * ∑ τ, M.part β τ * g τ * if τ ∘ ⇑e = w then 1 else 0
+Thermal.packed_line {ι κ S T A I V : Type} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ] [Nonempty ι]
+  [Nonempty κ] [Fintype T] [Fintype V] [Fintype S] [Nonempty S] [DecidableEq S] [Fintype A] [Nonempty A] [DecidableEq A]
+  [DecidableEq V] {r : ℕ} [Fintype I] (M : Thermal.LocalBox A S ι r) (B : Thermal.Probe T κ) (e : I → T ↪ S)
+  (p : I → V ↪ S) (w : V → A) (hd : ∀ (i j : I), i ≠ j → ∀ (t u : T), (e i) t ≠ (e j) u)
+  (hs : ∀ (τ : S → A) (i : I), τ ∘ ⇑(p i) = w → Thermal.Splits (M.block τ) B (e i)) (β : ℝ) (hβ : 0 < β) (x : ℝ) :
+  ↑(Fintype.card I) * B.opt β 1 (Thermal.point x) / (↑(Fintype.card S) * Thermal.cost A V r β) ≤
+    M.avg β (Thermal.point x)
+Thermal.contact_rule {ι S : Type} [Fintype ι] [DecidableEq ι] {m : ℕ} {P : Thermal.Probe S ι}
+  (W : Thermal.Words S ι m P) (β : ℝ) :
+  P.J 1 = Complex.I • Thermal.comm (Thermal.energy P.E) W.X ∧
+    Thermal.raw β P.E (P.J 1) 1 =
+      Real.pi / 2 * ∑ j, Real.exp (-β * P.E j) * (Thermal.comm W.X (Thermal.comm (Thermal.energy P.E) W.X) j j).re
+Thermal.optical_bulk {A Q : Type} [Fintype Q] [DecidableEq Q] [Nonempty Q] [Fintype A] [Nonempty A] {r : ℕ}
+  (M : Thermal.Plane A Q r) (β : ℝ) (hβ : 0 < β) : ∃ ν, Thermal.Bulk (Thermal.boxes M β) ν
+Thermal.theorem_islands {A Q : Type} [Fintype Q] [DecidableEq Q] [Nonempty Q] [Fintype A] [Nonempty A] {r : ℕ}
+  (M : Thermal.Plane A Q r) (h : Thermal.Islands M) (β : ℝ) (hβ : 0 < β) :
+  (∃ ν, Thermal.Bulk (Thermal.boxes M β) ν) ∧
+    ∀ (μ : Thermal.Spectrum), Thermal.Bulk (Thermal.boxes M β) μ → Thermal.IslandResult M β μ
+'Thermal.bright' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.thermal_patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.packed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.contact_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.optical_bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Thermal.theorem_islands' depends on axioms: [propext, Classical.choice, Quot.sound]
+Island types and axioms checked 6
+VM-only external kernel configuration {'con-ron': ['/opt/palomar/bin/con-ron', '--jobs=2', '--verified']}
+Resolving dependencies
+Building Challenge
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Thermal.bright, Thermal.thermal_patch, Thermal.packed_line, Thermal.contact_rule, Thermal.optical_bulk, Thermal.theorem_islands, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (18286 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Thermal.bright, Thermal.thermal_patch, Thermal.packed_line, Thermal.contact_rule, Thermal.optical_bulk, Thermal.theorem_islands, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: accepted 44942 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator status=0 seconds=117.30 largest_child_maxrss_KiB=713920 sampled_tree_rss_KiB=7054980 sampled_simultaneous_lean=0 samples=118
+con-ron first_to_last_s=8.01 sampled_rss_KiB=316752 samples=9
+leanchecker first_to_last_s=63.05 sampled_rss_KiB=544308 samples=64
+leanexport first_to_last_s=25.02 sampled_rss_KiB=6940576 samples=20
+Island verification passed 2026-12-27T12:49:32Z total_seconds=196
